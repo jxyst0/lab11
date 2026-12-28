@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: นายสุทธิชัย -
+# STUDENT ID: 690610734
